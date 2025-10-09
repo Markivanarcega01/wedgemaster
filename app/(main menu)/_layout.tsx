@@ -4,10 +4,7 @@ import "../../global.css";
 const RootLayout = () => {
   return (
     <Stack>
-      <Stack.Screen
-        name="index"
-        options={{ headerShown: true, title: "Home" }}
-      />
+      <Stack.Screen name="index" options={{ headerShown: false }} />
     </Stack>
   );
 };

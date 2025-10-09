@@ -4,7 +4,7 @@ import { Text, View } from "react-native";
 
 const Home = () => {
   return (
-    <View className="flex-1 bg-white">
+    <View className="flex-1 bg-white justify-center">
       <Text className="text-center p-4 border-0 rounded-lg bg-orange-300 text-2xl">
         Wedgemaster
       </Text>
@@ -38,6 +38,12 @@ const Home = () => {
           className="bg-white p-4 border-0 rounded-lg text-xl text-center"
         >
           Settings
+        </Link>
+        <Link
+          href="/login"
+          className="bg-white p-4 border-0 rounded-lg text-xl text-center"
+        >
+          Logout
         </Link>
       </View>
     </View>
